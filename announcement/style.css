@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --color-ink: #30203e;
+  --color-paper: #f5efff;
+  --color-lavender: #c5a6ff;
+  --color-mint: #b6eddb;
+}
+
+html,
+body {
+  background: black;
+}
