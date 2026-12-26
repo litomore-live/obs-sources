@@ -1,14 +1,24 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
   --color-ink: #30203e;
   --color-paper: #f5efff;
   --color-lavender: #c5a6ff;
+  --color-pink: #ffb9d4;
   --color-mint: #b6eddb;
+  --color-yellow: #ffe483;
+  --color-violet: #7943c6;
 }
 
-html,
-body {
-  background: black;
+img {
+  image-rendering: pixelated;
+}
+
+strong {
+  white-space: nowrap;
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.35em;
+  text-decoration-skip-ink: none;
+  text-underline-offset: -0.2em;
 }
