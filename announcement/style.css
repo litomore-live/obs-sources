@@ -11,7 +11,13 @@
   --color-violet: #7943c6;
 }
 
-img {
+/* Scale the overlay as a unit below its 500px design width. */
+:root {
+  font-size: min(3.2vw, 16px);
+}
+
+header img,
+footer img {
   image-rendering: pixelated;
 }
 
